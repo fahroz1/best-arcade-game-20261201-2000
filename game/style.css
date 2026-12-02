@@ -1,0 +1,37 @@
+/* style.css — page chrome around the Comet Courier canvas. */
+* { box-sizing: border-box; }
+
+html, body {
+  margin: 0;
+  padding: 0;
+  background: #05081a;
+}
+
+body {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+
+#stage {
+  text-align: center;
+}
+
+#game {
+  display: block;
+  width: min(1280px, 100vw);
+  height: auto;
+  background: #0a1030;
+  border: 2px solid #2a3a6e;
+  border-radius: 10px;
+  cursor: crosshair;
+}
+
+#help {
+  margin: 10px 0 0;
+  color: #9fb4ff;
+  font-size: 14px;
+  letter-spacing: 0.02em;
+}
